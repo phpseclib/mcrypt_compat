@@ -8,7 +8,6 @@ PHP 5.x-8.x polyfill for mcrypt extension.
 
 - [Become a backer or sponsor on Patreon](https://www.patreon.com/phpseclib)
 - [One-time donation via PayPal or crypto-currencies](http://sourceforge.net/donate/index.php?group_id=198487)
-- [Subscribe to Tidelift](https://tidelift.com/subscription/pkg/packagist-phpseclib-mcrypt-compat?utm_source=packagist-phpseclib-mcrypt-compat&utm_medium=referral&utm_campaign=readme)
 
 ## Installation
 
@@ -61,4 +60,4 @@ The mcrypt extension's behavior underwent changes as new versions of PHP were re
 
 ## Security contact information
 
-To report a security vulnerability, please use the [Tidelift security contact](https://tidelift.com/security). Tidelift will coordinate the fix and disclosure.
+To report a security vulnerability, please use [GitHub's private vulnerability reporting](https://github.com/phpseclib/phpseclib/security/advisories/new). Your report becomes a draft security advisory, which may be published as you wrote it once the vulnerability is fixed.
